@@ -13,5 +13,5 @@
   - [ ] youtube to mp4 api
   - [ ] youtube to mp3 i18n
 - @seilylook
-  - [ ] youtube to mp3 api add
+  - [x] youtube to mp3 api add
   - [ ] youtube x to y page 늘리기
