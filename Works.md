@@ -10,8 +10,17 @@
 
 ## 15
 - @minkj1992
-  - [ ] youtube to mp4 api
-  - [ ] youtube to mp3 i18n
+  - [x] youtube to mp4 api
+  - [x] Deploy server with concurrent(x5)
 - @seilylook
   - [x] youtube to mp3 api add
-  - [ ] youtube x to y page 늘리기
+  - [x] youtube x to y page 늘리기
+## 17
+- @minkj1992
+  - [ ] Filekit header with youtube 2 mp3
+  - [ ] Filekit feature components
+- @seilylook
+  - [ ] youtube to mp3 i18n
+  - [ ] attach to mp4 api
+  
+
